@@ -1,0 +1,104 @@
+.pf2e-portrait-tokenizer-dialog {
+  min-width: 560px;
+}
+
+.pf2e-portrait-tokenizer-workspace {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pf2e-portrait-tokenizer-canvas {
+  width: min(512px, 70vh);
+  height: min(512px, 70vh);
+  max-width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    linear-gradient(45deg, rgba(255,255,255,0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255,255,255,0.08) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.08) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.08) 75%);
+  background-size: 24px 24px;
+  background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.pf2e-portrait-tokenizer-canvas:active {
+  cursor: grabbing;
+}
+
+.pf2e-portrait-tokenizer-controls {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.pf2e-portrait-tokenizer-controls label:not(.pf2e-portrait-tokenizer-checkbox) {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.pf2e-portrait-tokenizer-checkbox {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.pf2e-portrait-tokenizer-dialog .hint {
+  opacity: 0.75;
+  margin: 0;
+}
+
+
+
+
+
+
+/* Compact PF2E sheet-header control: occupies no additional sheet height. */
+.pf2e-portrait-tokenizer-header-button {
+  white-space: nowrap;
+}
+
+.pf2e-portrait-tokenizer-header-button i {
+  margin-right: 4px;
+}
+
+
+/* Token HUD full-art control. Uses Foundry's native control-icon structure. */
+.pf2e-portrait-tokenizer-view-art {
+  cursor: pointer;
+}
+
+.pf2e-portrait-tokenizer-view-art-side {
+  position: static !important;
+  margin: 2px 0 !important;
+}
+
+/* Diagnostic fallback if Foundry/PF2E exposes no recognizable side column. */
+.pf2e-portrait-tokenizer-view-art-fallback {
+  position: absolute !important;
+  left: 50% !important;
+  top: -54px !important;
+  transform: translateX(-50%) !important;
+  z-index: 99999 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  background: #ff00ff !important;
+  color: #000 !important;
+  border: 3px solid #000 !important;
+  border-radius: 5px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.pf2e-portrait-tokenizer-view-art-fallback i {
+  font-size: 22px !important;
+}

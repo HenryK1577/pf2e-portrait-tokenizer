@@ -1,0 +1,33 @@
+{
+  "id": "pf2e-portrait-tokenizer",
+  "title": "PF2E Portrait Tokenizer",
+  "description": "Create circular tokens from full character art and view character art from the Token HUD.",
+  "version": "0.3.5",
+  "authors": [
+    {
+      "name": "Henry Klepper"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/tokenizer.css"
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.4.0",
+          "verified": "8.4.0"
+        }
+      }
+    ]
+  }
+}
